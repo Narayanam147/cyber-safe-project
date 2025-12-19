@@ -1,0 +1,31 @@
+{
+  "scan": {
+    "enabled": true,
+    "interval": "1h",
+    "threshold": 5
+  },
+  "quarantine": {
+    "enabled": true,
+    "location": "/var/quarantine",
+    "maxSize": "100MB"
+  },
+  "reporting": {
+    "enabled": true,
+    "email": {
+      "enabled": true,
+      "recipient": "admin@example.com"
+    }
+  },
+  "malwareSignatures": {
+    "path": "./signatures/signatures.json",
+    "updateFrequency": "daily"
+  },
+  "logging": {
+    "level": "info",
+    "file": "/var/log/cyber-police.log"
+  },
+  "repair": {
+    "enabled": true,
+    "backupLocation": "/var/backup"
+  }
+}
